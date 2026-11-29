@@ -3318,5 +3318,25 @@
       "US"
     ],
     "imageUrl": null
+  },
+  {
+    "model": "HD435REF",
+    "name": "Shark FlexStyle Certified Renewed 6-in-1 Air Styler & Hair Dryer with Diffuser",
+    "category": "美发造型",
+    "officialUrl": "https://www.sharkninja.com/shark-flexstyle-air-styling-drying-system---curly-coily/HD435REF.html",
+    "markets": [
+      "US"
+    ],
+    "imageUrl": "https://assets.sharkninja.com/image/upload/f_auto/q_auto/SharkNinja-NA/HD435REF_01.jpg"
+  },
+  {
+    "model": "AV2900XEUKWH",
+    "name": "Shark ThermaCharged PowerDetect Wet & Dry Robot Vacuum",
+    "category": "扫地机器人",
+    "officialUrl": "https://www.sharkninja.co.uk/shark-thermacharged-powerdetect-wet-dry-robot-vacuum/AV2900XEUKWH.html",
+    "markets": [
+      "UK"
+    ],
+    "imageUrl": "https://assets.sharkninja.com/image/upload/f_auto/q_auto/SharkNinja-EU/AV2900XEUKWH_01.jpg"
   }
 ]

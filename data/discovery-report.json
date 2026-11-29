@@ -1,16 +1,16 @@
 {
-  "checkedAt": "2026-11-28T11:59:08Z",
+  "checkedAt": "2026-11-29T12:10:33Z",
   "sourceRefreshSkipped": false,
   "sourceCount": 26,
   "sourcesSucceeded": 25,
   "sourceFailures": [
     "美国 · 热风梳: 来源没有可识别的 Shark 主机商品"
   ],
-  "remoteProductCount": 240,
+  "remoteProductCount": 239,
   "missingImageCount": 0,
   "missingImageModels": [],
-  "publishedProductCount": 332,
+  "publishedProductCount": 334,
   "knownProductsUpdated": 0,
-  "autoPublished": 0,
+  "autoPublished": 2,
   "unverifiedCount": 0
 }
