@@ -3368,5 +3368,35 @@
       "UK"
     ],
     "imageUrl": "https://assets.sharkninja.com/image/upload/f_auto/q_auto/SharkNinja-EU/EW101UK_01.jpg"
+  },
+  {
+    "model": "HD1202PUB",
+    "name": "Shark Jet Dual Voltage Hair Dryer, Concentrator & Diffuser, Sunset Gradient",
+    "category": "吹风机",
+    "officialUrl": "https://www.sharkninja.com/shark-jet-dual-voltage-hair-dryer/HD1202PUB.html",
+    "markets": [
+      "US"
+    ],
+    "imageUrl": null
+  },
+  {
+    "model": "FW312PLS",
+    "name": "Shark CryoGlow LED Face Mask with Stand, Lilac",
+    "category": "光疗面罩",
+    "officialUrl": "https://www.sharkninja.com/shark-cryoglow-red-blue-infared-led-face-mask-charging-stand-lilac/FW312PLS.html",
+    "markets": [
+      "US"
+    ],
+    "imageUrl": "https://assets.sharkninja.com/image/upload/f_auto/q_auto/SharkNinja-NA/FW312PLS_01.jpg"
+  },
+  {
+    "model": "HD432VPUK",
+    "name": "Shark FlexStyle Limited Edition Violet 4-in-1 Air Styler & Hair Dryer Gift Set HD432VPUK",
+    "category": "美发造型",
+    "officialUrl": "https://www.sharkninja.co.uk/shark-flexstyle-limited-edition-violet-4-in-1-air-styler-hair-dryer-gift-set-hd432vpuk/HD432VPUK.html",
+    "markets": [
+      "UK"
+    ],
+    "imageUrl": "https://assets.sharkninja.com/image/upload/f_auto/q_auto/SharkNinja-EU/HD432VPUK_01.jpg"
   }
 ]
