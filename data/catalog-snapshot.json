@@ -3398,5 +3398,25 @@
       "UK"
     ],
     "imageUrl": "https://assets.sharkninja.com/image/upload/f_auto/q_auto/SharkNinja-EU/HD432VPUK_01.jpg"
+  },
+  {
+    "model": "HD440BKREF",
+    "name": "Shark Certified Renewed 5-in-1 FlexStyle",
+    "category": "美发造型",
+    "officialUrl": "https://www.sharkninja.com/shark-certified-renewed-flexstyle-air-styling-drying-system-ultimate-6-piece-accessory-pack/HD440BKREF.html",
+    "markets": [
+      "US"
+    ],
+    "imageUrl": "https://assets.sharkninja.com/image/upload/f_auto/q_auto/SharkNinja-NA/HD440BKREF_01.jpg"
+  },
+  {
+    "model": "HT212ME",
+    "name": "Shark SmoothStyle Heated Brush & Smoothing Comb with Storage Bag HT212ME",
+    "category": "美发造型",
+    "officialUrl": "https://www.sharkninja.co.uk/shark-smoothstyle-heated-brush-smoothing-comb-with-storage-bag-ht212me/HT212ME.html",
+    "markets": [
+      "UK"
+    ],
+    "imageUrl": "https://assets.sharkninja.com/image/upload/f_auto/q_auto/SharkNinja-EU/HT212ME_01.jpg"
   }
 ]
