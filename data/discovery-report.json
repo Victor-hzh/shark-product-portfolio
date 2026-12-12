@@ -1,12 +1,13 @@
 {
-  "checkedAt": "2026-12-11T19:49:58Z",
+  "checkedAt": "2026-12-12T18:32:15Z",
   "sourceRefreshSkipped": false,
   "sourceCount": 26,
-  "sourcesSucceeded": 25,
+  "sourcesSucceeded": 24,
   "sourceFailures": [
-    "美国 · 热风梳: 来源没有可识别的 Shark 主机商品"
+    "美国 · 热风梳: 来源没有可识别的 Shark 主机商品",
+    "日本 · Shark 产品: HTTP Error 403: Forbidden"
   ],
-  "remoteProductCount": 248,
+  "remoteProductCount": 198,
   "missingImageCount": 0,
   "missingImageModels": [],
   "publishedProductCount": 342,
