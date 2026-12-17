@@ -3428,5 +3428,15 @@
       "UK"
     ],
     "imageUrl": "https://assets.sharkninja.com/image/upload/f_auto/q_auto/SharkNinja-EU/EW101UKT_01.jpg"
+  },
+  {
+    "model": "AZ3000",
+    "name": "Shark Stratos DuoClean PowerFins Upright Vacuum",
+    "category": "立式吸尘器",
+    "officialUrl": "https://www.sharkninja.com/shark-stratos-duoclean-powerfins-upright-vacuum/AZ3000.html",
+    "markets": [
+      "US"
+    ],
+    "imageUrl": "https://assets.sharkninja.com/image/upload/f_auto/q_auto/SharkNinja-NA/AZ3000_01.jpg"
   }
 ]
