@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-23T10:25:44Z",
+  "checkedAt": "2026-12-24T10:40:30Z",
   "sourceRefreshSkipped": false,
   "sourceCount": 26,
   "sourcesSucceeded": 25,
@@ -9,8 +9,8 @@
   "remoteProductCount": 246,
   "missingImageCount": 0,
   "missingImageModels": [],
-  "publishedProductCount": 345,
+  "publishedProductCount": 346,
   "knownProductsUpdated": 0,
-  "autoPublished": 0,
+  "autoPublished": 1,
   "unverifiedCount": 0
 }
