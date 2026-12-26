@@ -1,16 +1,18 @@
 {
-  "checkedAt": "2026-12-25T10:48:12Z",
+  "checkedAt": "2026-12-26T10:18:02Z",
   "sourceRefreshSkipped": false,
   "sourceCount": 26,
   "sourcesSucceeded": 25,
   "sourceFailures": [
     "美国 · 热风梳: 来源没有可识别的 Shark 主机商品"
   ],
-  "remoteProductCount": 247,
-  "missingImageCount": 0,
-  "missingImageModels": [],
-  "publishedProductCount": 346,
+  "remoteProductCount": 248,
+  "missingImageCount": 1,
+  "missingImageModels": [
+    "HD6001UK-BYO"
+  ],
+  "publishedProductCount": 347,
   "knownProductsUpdated": 0,
-  "autoPublished": 0,
+  "autoPublished": 1,
   "unverifiedCount": 0
 }
